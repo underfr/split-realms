@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://achievements_screen_001"]
+
+[ext_resource type="Script" path="res://scripts/AchievementsScreen.gd" id="1"]
+
+[node name="AchievementsScreen" type="CanvasLayer"]
+script = ExtResource("1")

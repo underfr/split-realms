@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://credits_screen_001"]
+
+[ext_resource type="Script" path="res://scripts/CreditsScreen.gd" id="script_credits"]
+
+[node name="CreditsScreen" type="Node2D"]
+script = ExtResource("script_credits")

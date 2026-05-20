@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://elite_enemy_001"]
+
+[ext_resource type="Script" path="res://scripts/EliteEnemy.gd" id="script_elite"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_elite"]
+size = Vector2(32, 42)
+
+[node name="EliteEnemy" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("script_elite")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 10)
+shape = SubResource("RectangleShape2D_elite")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="HPBar" type="ProgressBar" parent="."]
+position = Vector2(-32, -60)
+custom_minimum_size = Vector2(64, 8)
+show_percentage = false
+value = 150.0

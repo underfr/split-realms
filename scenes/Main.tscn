@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://1t4h2rd6prfc"]
+
+[ext_resource type="PackedScene" uid="uid://u1ymwxid0tbr" path="res://scenes/player/Player.tscn" id="1_elqb8"]
+[ext_resource type="PackedScene" uid="uid://lsn23v5eae8n" path="res://scenes/ui/ChoiceUI.tscn" id="3_rarhs"]
+[ext_resource type="PackedScene" path="res://scenes/ui/HUD.tscn" id="4_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/GameOver.tscn" id="5_gameover"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ShopUI.tscn" id="6_shop"]
+[ext_resource type="PackedScene" path="res://scenes/ui/EventUI.tscn" id="7_event"]
+[ext_resource type="PackedScene" path="res://scenes/ui/EliteRewardUI.tscn" id="8_elite_reward"]
+[ext_resource type="PackedScene" path="res://scenes/ui/VictoryScreen.tscn" id="9_victory"]
+[ext_resource type="Script" uid="uid://on5jnv2ka8ux" path="res://scripts/Main.gd" id="script_main"]
+
+[node name="Main" type="Node2D" unique_id=861630140]
+script = ExtResource("script_main")
+
+[node name="RoomContainer" type="Node2D" parent="." unique_id=1299838473]
+
+[node name="Player" parent="." unique_id=1710574660 instance=ExtResource("1_elqb8")]
+position = Vector2(100, 192)
+
+[node name="ChoiceUI" parent="." unique_id=2092679610 instance=ExtResource("3_rarhs")]
+
+[node name="HUD" parent="." unique_id=38408671 instance=ExtResource("4_hud")]
+
+[node name="GameOver" parent="." unique_id=1213552891 instance=ExtResource("5_gameover")]
+
+[node name="ShopUI" parent="." unique_id=1715955336 instance=ExtResource("6_shop")]
+
+[node name="EventUI" parent="." unique_id=611184018 instance=ExtResource("7_event")]
+
+[node name="EliteRewardUI" parent="." unique_id=2072288228 instance=ExtResource("8_elite_reward")]
+
+[node name="VictoryScreen" parent="." unique_id=972234971 instance=ExtResource("9_victory")]
+
+[node name="VignetteLayer" type="CanvasLayer" parent="." unique_id=2101386960]
+layer = 50
+
+[node name="DamageVignette" type="ColorRect" parent="VignetteLayer" unique_id=763061313]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.75, 0, 0, 0)
+
+[node name="FadeLayer" type="CanvasLayer" parent="." unique_id=599268006]
+layer = 100
+
+[node name="FadeRect" type="ColorRect" parent="FadeLayer" unique_id=1507110624]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0)

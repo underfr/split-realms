@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://elite_reward_001"]
+
+[ext_resource type="Script" path="res://scripts/EliteRewardUI.gd" id="script_reward"]
+
+[node name="EliteRewardUI" type="CanvasLayer"]
+layer = 15
+visible = false
+script = ExtResource("script_reward")

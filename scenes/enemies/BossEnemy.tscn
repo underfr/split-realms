@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://boss_enemy_001"]
+
+[ext_resource type="Script" path="res://scripts/BossEnemy.gd" id="script_boss"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_boss"]
+size = Vector2(40, 52)
+
+[node name="BossEnemy" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("script_boss")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 12)
+shape = SubResource("RectangleShape2D_boss")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="HPBar" type="ProgressBar" parent="."]
+position = Vector2(-48, -80)
+custom_minimum_size = Vector2(96, 10)
+show_percentage = false
+value = 300.0

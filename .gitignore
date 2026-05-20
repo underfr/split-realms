@@ -1,0 +1,7 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.txt
+ameliorations.md
+config.md
+.claude/

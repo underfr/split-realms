@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://projectile_001"]
+
+[ext_resource type="Script" path="res://scripts/Projectile.gd" id="script_proj"]
+[ext_resource type="Texture2D" path="res://assets/sprites/Units/Red Units/Archer/Arrow.png" id="tex_arrow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_proj"]
+size = Vector2(20, 6)
+
+[node name="Projectile" type="Area2D"]
+script = ExtResource("script_proj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_proj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("tex_arrow")
+scale = Vector2(0.4, 0.4)

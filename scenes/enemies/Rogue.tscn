@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://rogue_scene_001"]
+
+[ext_resource type="Script" path="res://scripts/Rogue.gd" id="script_rogue"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rogue"]
+size = Vector2(24, 32)
+
+[node name="Rogue" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("script_rogue")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_rogue")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="HPBar" type="ProgressBar" parent="."]
+position = Vector2(-24, -52)
+custom_minimum_size = Vector2(48, 6)
+show_percentage = false
+value = 50.0

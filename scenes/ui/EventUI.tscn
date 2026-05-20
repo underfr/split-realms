@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://event_ui_001"]
+
+[ext_resource type="Script" path="res://scripts/EventUI.gd" id="script_event"]
+[ext_resource type="Texture2D" path="res://assets/sprites/UI Elements/UI Elements/Papers/SpecialPaper.png" id="tex_paper"]
+
+[node name="EventUI" type="CanvasLayer"]
+script = ExtResource("script_event")
+layer = 15
+visible = false
+
+[node name="Dim" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.55)
+
+[node name="BG" type="TextureRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -270.0
+offset_top = -250.0
+offset_right = 270.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("tex_paper")
+stretch_mode = 7
+
+[node name="Margin" type="MarginContainer" parent="BG"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="VBox" type="VBoxContainer" parent="BG/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="BG/Margin/VBox"]
+layout_mode = 2
+text = "Titre"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 24
+
+[node name="DescLabel" type="Label" parent="BG/Margin/VBox"]
+layout_mode = 2
+text = "Description"
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 15
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="BG/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="ResultLabel" type="Label" parent="BG/Margin/VBox"]
+layout_mode = 2
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 15
+visible = false
+
+[node name="ContinueButton" type="Button" parent="BG/Margin/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 45)
+text = "Continuer"
+theme_override_font_sizes/font_size = 16
+visible = false

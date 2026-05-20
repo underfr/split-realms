@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bklm83akr5372"]
+
+[ext_resource type="Script" uid="uid://bqtp7djvty5gy" path="res://scripts/ShopUI.gd" id="script_shop"]
+
+[node name="ShopUI" type="CanvasLayer" unique_id=1051543870]
+layer = 15
+visible = false
+script = ExtResource("script_shop")
